@@ -26,17 +26,17 @@ Building scalable backend systems with Node.js, Express.js, NestJS, and modern b
 
 I'm a **Back-End Developer** specializing in **Node.js, Express.js, and NestJS**, focused on building secure, scalable, and maintainable backend systems.
 
-I have experience building production-ready RESTful APIs, authentication systems, modular architectures, and database-driven applications using both SQL and NoSQL technologies.
+I have experience building **production-ready RESTful APIs, authentication and authorization systems, modular architectures, database-driven applications, and role-based access control systems** using both SQL and NoSQL technologies.
 
-Currently, I work remotely as a **Back-End Developer** at a US-based startup while also delivering backend solutions for freelance clients.
+Currently, I work remotely as a **Part-time Back-End Developer at Styles**, a US-based startup, while also delivering backend solutions for freelance projects.
 
 ### 💡 I enjoy building systems that are
 
-- 🔒 Secure
-- 📈 Scalable
-- 🧩 Modular
-- ⚡ Maintainable
-- 🚀 Production-ready
+* 🔒 Secure
+* 📈 Scalable
+* 🧩 Modular
+* ⚡ Maintainable
+* 🚀 Production-ready
 
 ---
 
@@ -44,13 +44,13 @@ Currently, I work remotely as a **Back-End Developer** at a US-based startup whi
 
 <div align="center">
 
-| Backend | Databases | Architecture | Integrations |
-|----------|-----------|--------------|--------------|
-| Node.js | PostgreSQL | Clean Architecture | Stripe |
-| NestJS | MongoDB | Modular Design | Socket.io |
-| Express.js | MySQL | RESTful APIs | Cloudinary |
-| TypeScript | Mongoose | RBAC Systems | JWT |
-| JavaScript | Geospatial Queries | Zod Validation | Real-Time Systems |
+| Backend    | Databases                | Architecture & Practices | Integrations      |
+| ---------- | ------------------------ | ------------------------ | ----------------- |
+| Node.js    | PostgreSQL               | Clean Architecture       | Cloudinary        |
+| NestJS     | MongoDB                  | Modular Design           | Socket.io         |
+| Express.js | MySQL                    | RESTful APIs             | JWT               |
+| TypeScript | Mongoose                 | RBAC Systems             | Real-Time Systems |
+| JavaScript | Relational Data Modeling | Validation               | API Integrations  |
 
 </div>
 
@@ -70,22 +70,28 @@ Currently, I work remotely as a **Back-End Developer** at a US-based startup whi
 <img src="https://skillicons.dev/icons?i=mongodb,postgresql,mysql"/>
 </p>
 
-## 🛠️ Tools & DevOps
+## 🛠️ Tools & Development
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,docker,postman,vscode"/>
+<img src="https://skillicons.dev/icons?i=git,github,postman,vscode,docker"/>
 </p>
 
 ### Additional Skills
 
-- Clean Architecture
-- Modular Design
-- RESTful API Design
-- Authentication & Authorization
-- Unit Testing
-- API Debugging
-- Security Best Practices
-- Performance Optimization
+* Clean Architecture
+* Modular Design
+* RESTful API Design
+* Authentication & Authorization
+* JWT Authentication
+* Role-Based Access Control (RBAC)
+* Database Design
+* Relational Data Modeling
+* Data Validation
+* Unit Testing
+* API Debugging
+* Performance Optimization
+* Real-Time Applications
+* Secure Backend Development
 
 ---
 
@@ -95,166 +101,307 @@ Currently, I work remotely as a **Back-End Developer** at a US-based startup whi
 
 **Back-End Developer • Part-time • Remote**
 
-Working as the primary Back-End Developer on a logistics SaaS platform serving transportation companies across the United States.
+Working as the primary Back-End Developer on a logistics SaaS platform used by transportation companies in the United States.
 
 ### Responsibilities
 
-- Developing new backend features
-- Maintaining production services
-- Implementing business requirements
-- Optimizing backend performance
-- Fixing bugs and improving system reliability
-- Collaborating remotely with the product team
+* Developing new backend features based on business and management requirements
+* Implementing backend modifications and business logic
+* Diagnosing and resolving bugs across existing backend services
+* Maintaining and optimizing backend services
+* Improving system stability, reliability, and performance
+* Supporting ongoing product development
+* Collaborating remotely with the team to deliver backend improvements
 
 ---
 
 ## 💻 Freelance Back-End Developer
 
-Developing production-ready backend systems for real-world clients using Node.js, Express.js, and NestJS.
+Developing backend systems for real-world project requirements using **Node.js, Express.js, and NestJS**.
 
 ### Responsibilities
 
-- RESTful API Development
-- Authentication & Authorization
-- Database Design
-- Clean Architecture
-- Role-Based Access Control (RBAC)
-- API Testing & Debugging
-- Performance Optimization
-- Backend Documentation
+* Designing and developing RESTful APIs
+* Implementing authentication and authorization systems
+* Implementing Role-Based Access Control (RBAC)
+* Designing and optimizing MongoDB, PostgreSQL, and MySQL databases
+* Structuring applications using clean architecture
+* Building modular backend services
+* Implementing validation and reliable API workflows
+* Debugging and optimizing backend services
+* Developing maintainable and scalable backend solutions
 
 ---
 
 # 🏆 Featured Projects
 
-## 🔹 Defendants & Case Management System
+## 🔹 Eterna — Digital Wedding Invitation Platform
 
-### NestJS • PostgreSQL • TypeScript
+### Node.js • MongoDB • React • Cloudinary
 
-Production-ready backend platform developed for an Egyptian police department to manage defendants, legal cases, status tracking, and structured record retrieval.
+A full-stack digital wedding invitation platform with invitation lifecycle management, customer self-service, and admin approval workflows.
 
 ### Highlights
 
-- Role-Based Access Control (RBAC)
-- Advanced Filtering & Search
-- Audit-Oriented Workflows
-- Secure Validation
-- Scalable PostgreSQL Database Design
+* Invitation lifecycle management
+* Customer self-service workflows
+* Admin approval workflows
+* RESTful API architecture
+* Invitation management
+* RSVP management
+* Guest messages
+* Gallery management
+* Authentication
+* Customer management
+* Reusable multi-template architecture
+* Dynamic themes
+* Content customization
+* Pricing and discount system
+* Cloudinary media storage and delivery
+
+---
+
+## 🔹 Defendants & Case Management System
+
+### NestJS • TypeScript • PostgreSQL
+
+A secure case management platform developed for an Egyptian police department to manage defendants, legal cases, status tracking, and structured record retrieval.
+
+### Highlights
+
+* Secure backend architecture
+* Role-Based Access Control (RBAC)
+* Legal case management
+* Defendant management
+* Status tracking
+* Structured record retrieval
+* Advanced filtering
+* Relational database design
+* RESTful APIs
+* Data validation
+* Modular service architecture
+* Maintainable backend operations
 
 ---
 
 ## 🔹 Secure Access
 
-### NestJS • MongoDB • TypeScript
+### NestJS • TypeScript • MongoDB
 
-Enterprise-grade event access platform featuring secure authentication, 2FA, role-based access control, and QR-powered gate validation.
-
-### Highlights
-
-- Authentication & Authorization
-- Two-Factor Authentication
-- QR-Based Validation
-- Real-Time Operations
-- Modular Architecture
-
----
-
-## 🔹 Humanitarian Relief Platform
-
-### Node.js • TypeScript • MongoDB
-
-Collaborative backend project supporting humanitarian aid operations through scalable APIs, structured data handling, and validation workflows.
+A secure event access platform featuring authentication, two-factor authentication, role-based access control, and real-time QR-based gate validation.
 
 ### Highlights
 
-- API Integrations
-- Validation Workflows
-- Team Collaboration
-- Scalable Service Modules
+* Authentication & Authorization
+* Two-Factor Authentication (2FA)
+* Role-Based Access Control
+* Event Management
+* Attendee Management
+* QR-Based Gate Validation
+* Real-Time Validation
+* Administrative Operations
+* Modular Backend Architecture
+* Secure Access Workflows
 
 ---
 
-## 🔹 Events Ticketing Platform *(In Progress)*
+## 🔹 Events Ticketing Platform
 
-### NestJS • PostgreSQL • TypeScript
+### NestJS • TypeScript • PostgreSQL
 
-Currently building a scalable event ticketing platform supporting event discovery, booking workflows, secure payments, and organizer operations.
+A scalable event ticketing platform supporting event management, ticket tiers, booking workflows, attendee management, notifications, and organizer operations.
 
-### Planned Features
+### Highlights
 
-- Event Discovery
-- Ticket Tiers
-- Booking Workflow
-- Secure Payments
-- QR Ticket Generation
-- Automated Ticket Delivery
-- Organizer Analytics
-- Notifications
-- Promo Codes
-- Waitlists
-- Real-Time Check-In
+* Event Management
+* Event Discovery
+* Ticket Tiers
+* Booking Workflows
+* QR-Based Ticket Generation
+* Attendee Check-In Validation
+* Automated Ticket Delivery
+* Organizer Management
+* Attendee Management
+* Notifications
+* Promo Codes
+* Waitlists
+* Real-Time Event Operations
+* Modular Backend Services
+
+---
+
+# 🛠️ Backend Capabilities
+
+## 🔐 Authentication & Authorization
+
+Experienced in implementing secure authentication and authorization workflows including:
+
+* JWT Authentication
+* Role-Based Access Control
+* Two-Factor Authentication
+* User Authorization
+* Protected API Routes
+* Permission-Based Workflows
+
+---
+
+## 🗄️ Database Architecture
+
+Experience working with both relational and NoSQL databases.
+
+### SQL
+
+* PostgreSQL
+* MySQL
+* Relational Data Modeling
+* Database Schema Design
+* Query Optimization
+
+### NoSQL
+
+* MongoDB
+* Mongoose
+* Document-Based Data Modeling
+* Schema Design
+
+---
+
+## 🌐 API Development
+
+Experienced in designing and developing backend APIs using:
+
+* RESTful API Architecture
+* Express.js
+* NestJS
+* Request Validation
+* Authentication Middleware
+* Authorization Middleware
+* Error Handling
+* API Testing
+* API Debugging
+
+---
+
+## 🧩 Backend Architecture
+
+Focused on building maintainable backend applications using:
+
+* Clean Architecture
+* Modular Architecture
+* Separation of Concerns
+* Reusable Services
+* Structured Controllers
+* Service-Based Design
+* Maintainable Database Layers
 
 ---
 
 # 📚 Education & Certifications
 
-## 🎓 Backend Development Diploma
+## 🎓 Back-end Development Diploma
 
-**Route Training Center**
+**Route Training Center — 11/2025**
 
-- Node.js
-- Express.js
-- MongoDB
-- JWT Authentication
-- RESTful API Development
+Focused on server-side programming and backend development.
+
+### Covered
+
+* Node.js
+* Express.js
+* MongoDB
+* Mongoose
+* JWT Authentication
+* RESTful API Development
+* Server-Side Programming
 
 ---
 
 ## 🎓 Frontend Development Diploma
 
-**Route Training Center**
+**Route Training Center — 03/2025**
 
-- React.js
-- JavaScript (ES6+)
-- Tailwind CSS
-- Bootstrap
-- Next.js Fundamentals
+### Covered
+
+* HTML
+* CSS
+* JavaScript (ES6+)
+* Bootstrap
+* Tailwind CSS
+* MUI
+* React.js
+* Next.js Fundamentals
+* Responsive UI Development
 
 ---
 
 ## 🎓 Programming Fundamentals Diploma
 
-**Route Training Center**
+**Route Training Center — 04/2024**
 
-- C++
-- OOP
-- Data Structures
-- Algorithms
-- Design Patterns
+### Covered
+
+* C++
+* Object-Oriented Programming
+* Data Structures
+* Algorithms
+* Design Patterns
+* Programming Fundamentals
 
 ---
 
 ## 🎓 Diploma of Computer Science
 
-**IDEAL Center for Computer & Advanced Technology**
+**IDEAL Center for Computer & Advanced Technology — 05/2024**
 
-- Software Development
-- Databases
-- Algorithms
-- Computer Science Fundamentals
+**Grade: Very Good**
+
+### Covered
+
+* Software Development
+* Databases
+* Algorithms
+* Computer Science Fundamentals
 
 ---
 
 # 📈 Current Focus
 
-- Advanced NestJS
-- Scalable Backend Architecture
-- System Design
-- Distributed Systems
-- PostgreSQL Optimization
-- Docker & Deployment
-- Testing
-- CI/CD
+I'm continuously improving my backend engineering skills with a focus on:
+
+* Advanced NestJS
+* Scalable Backend Architecture
+* System Design
+* Distributed Systems
+* PostgreSQL Optimization
+* Database Architecture
+* Docker & Deployment
+* Automated Testing
+* Unit Testing
+* CI/CD
+* Backend Performance
+* Production-Ready Systems
+
+---
+
+# 🔭 What I'm Working Toward
+
+My current goal is to deepen my expertise in backend engineering and system design while building reliable systems capable of handling real-world business requirements.
+
+I'm particularly interested in:
+
+* Designing scalable backend architectures
+* Building high-quality RESTful APIs
+* Improving database performance
+* Designing reliable distributed services
+* Writing maintainable and testable backend code
+* Building production-ready Node.js applications
+
+---
+
+# 🌍 Languages
+
+* 🇪🇬 **Arabic** — Native
+* 🇬🇧 **English** — Professional Working Proficiency
 
 ---
 
@@ -282,6 +429,6 @@ Currently building a scalable event ticketing platform supporting event discover
 
 ### ⭐ Thanks for visiting my GitHub profile ⭐
 
-Building scalable backend systems with clean architecture, secure APIs, and production-ready solutions.
+Building secure, scalable, and maintainable backend systems with Node.js, NestJS, and modern backend technologies.
 
 </div>
