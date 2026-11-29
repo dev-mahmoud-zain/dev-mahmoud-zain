@@ -1,19 +1,27 @@
-# <img src="https://readme-typing-svg.herokuapp.com?color=00BFFF&size=38&center=true&vCenter=true&width=900&height=70&lines=Hi%2C+I'm+Mahmoud+Zain;Back-End+Developer+%7C+Node.js+%7C+NestJS;" />
+# <img src="https://readme-typing-svg.herokuapp.com?color=00BFFF&size=38&center=true&vCenter=true&width=900&height=70&lines=Hi%2C+I'm+Mahmoud+Zain;MERN+Stack+Developer+%7C+Node.js+%7C+React;" />
 
 <div align="center">
 
-## 💼 Back-End Developer @ Styles (US-based Startup)
+## Full-Stack MERN Developer • Node.js & React
 
-Building scalable backend systems with Node.js, Express.js, NestJS, and modern backend technologies.
+Crafting responsive frontends with **React** and scalable, secure backends with **Node.js**, **Express.js**, and **NestJS**.
 
 <p>
 
-<a href="https://github.com/dev-mahmoud-zain?tab=repositories" target="_blank">
-<img src="https://img.shields.io/badge/Projects-Backend%20Systems-0A66C2?style=for-the-badge" alt="GitHub Repositories"/>
+<a href="https://dev-mahmoud-portfolio.web.app/" target="_blank">
+<img src="https://img.shields.io/badge/Live_Portfolio-dev--mahmoud--portfolio.web.app-00C7B7?style=for-the-badge&logo=firebase&logoColor=white" alt="Live Portfolio"/>
+</a>
+
+<a href="https://dev-mahmoud-portfolio.web.app/#projects" target="_blank">
+<img src="https://img.shields.io/badge/Projects-MERN%20%26%20Full--Stack-0A66C2?style=for-the-badge" alt="GitHub Repositories"/>
 </a>
 
 <a href="https://www.linkedin.com/in/dev-mahmoud-zain/" target="_blank">
 <img src="https://img.shields.io/badge/LinkedIn-Mahmoud%20Zain-0077B5?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="https://drive.google.com/file/d/1F_KnHUysAecxYr6AkXxree3zEcL2hpa5/view?usp=sharing" target="_blank">
+<img src="https://img.shields.io/badge/Preview_CV-Google%20Drive-4285F4?style=for-the-badge&logo=googledrive&logoColor=white" alt="Preview CV"/>
 </a>
 
 </p>
@@ -24,80 +32,84 @@ Building scalable backend systems with Node.js, Express.js, NestJS, and modern b
 
 # 👨‍💻 About Me
 
-I'm a **Back-End Developer** specializing in **Node.js, Express.js, and NestJS**, focused on building secure, scalable, and maintainable backend systems.
+I'm a **MERN Stack Developer** with **2+ years of experience** specializing in **MongoDB, Express.js, React, and Node.js** (along with **NestJS** and **TypeScript**). I focus on building end-to-end, high-performance web and desktop applications that seamlessly integrate intuitive frontend experiences with secure, scalable backend architectures.
 
-I have experience building **production-ready RESTful APIs, authentication and authorization systems, modular architectures, database-driven applications, and role-based access control systems** using both SQL and NoSQL technologies.
+I have extensive experience building **production-ready RESTful APIs, interactive React single-page applications, modular architectures, database-driven applications (SQL & NoSQL), role-based access control systems (RBAC), and offline-first desktop systems utilizing WebView2**.
 
-Currently, I work remotely as a **Part-time Back-End Developer at Styles**, a US-based startup, while also delivering backend solutions for freelance projects.
+Currently, I work remotely as a **Part-time Back-End Developer at Styles**, a US-based startup, while also developing full-stack solutions for real-world and freelance projects.
 
-### 💡 I enjoy building systems that are
+### Core Architectural Principles
 
-* 🔒 Secure
-* 📈 Scalable
-* 🧩 Modular
-* ⚡ Maintainable
-* 🚀 Production-ready
+* **Secure & Tested:** Defense-in-depth with strict validation, RBAC, and error sanitization
+* **Scalable & Performant:** Optimized queries, connection pooling, and non-blocking I/O
+* **Component-Driven & Modular:** Reusable React components and service-layer backend modularity
+* **Maintainable with Clean Architecture:** Strict separation of concerns and single responsibility
+* **Production-Ready & User-Centric:** Built for reliability in live production environments
 
 ---
 
-# 🧠 Core Expertise
+# ⚡ Core Expertise
 
 <div align="center">
 
-| Backend    | Databases                | Architecture & Practices | Integrations      |
-| ---------- | ------------------------ | ------------------------ | ----------------- |
-| Node.js    | PostgreSQL               | Clean Architecture       | Cloudinary        |
-| NestJS     | MongoDB                  | Modular Design           | Socket.io         |
-| Express.js | MySQL                    | RESTful APIs             | JWT               |
-| TypeScript | Mongoose                 | RBAC Systems             | Real-Time Systems |
-| JavaScript | Relational Data Modeling | Validation               | API Integrations  |
+| Frontend | Backend | Databases | Architecture & Integrations |
+| :--- | :--- | :--- | :--- |
+| React.js | Node.js | MongoDB | RESTful API Design |
+| TypeScript | Express.js | PostgreSQL | Clean Architecture |
+| JavaScript (ES6+) | NestJS | MySQL | Role-Based Access Control (RBAC) |
+| HTML5 & CSS3 | RESTful APIs | SQLite & Prisma | JWT & OAuth Security |
+| State Management | Socket.io | Mongoose & ORMs | Cloudinary & S3 Storage |
+| Component Architecture | API Middleware | Relational Data Modeling | WebView2 Desktop Packaging |
 
 </div>
 
 ---
 
-# ⚙️ Tech Stack
+# 🛠️ Tech Stack
 
-## 🚀 Backend Technologies
+## Frontend Stack
+
+<p>
+<img src="https://skillicons.dev/icons?i=react,typescript,javascript,html,css,tailwind,bootstrap,vite"/>
+</p>
+
+## Backend Technologies
 
 <p>
 <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,typescript,javascript"/>
 </p>
 
-## 🗄️ Databases
+## Databases & Storage
 
 <p>
-<img src="https://skillicons.dev/icons?i=mongodb,postgresql,mysql"/>
+<img src="https://skillicons.dev/icons?i=mongodb,postgresql,mysql,sqlite"/>
 </p>
 
-## 🛠️ Tools & Development
+## Tools & Development
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,postman,vscode,docker"/>
+<img src="https://skillicons.dev/icons?i=git,github,postman,vscode,docker,npm"/>
 </p>
 
 ### Additional Skills
 
-* Clean Architecture
-* Modular Design
-* RESTful API Design
-* Authentication & Authorization
-* JWT Authentication
+* Clean Architecture & Separation of Concerns
+* Component-Based UI Design & State Management
+* RESTful API Design & OpenAPI / Postman Documentation
+* Authentication & Authorization (JWT, OAuth, 2FA)
 * Role-Based Access Control (RBAC)
-* Database Design
-* Relational Data Modeling
-* Data Validation
-* Unit Testing
-* API Debugging
-* Performance Optimization
-* Real-Time Applications
-* Secure Backend Development
+* Relational & Document-Based Data Modeling
+* Data Validation & Sanitization
+* Unit Testing & API Debugging
+* Performance Tuning & Query Optimization
+* Real-Time Bidirectional Communication (Socket.io)
+* Desktop Application Encapsulation (WebView2)
 
 ---
 
 # 💼 Professional Experience
 
-## 🚚 Styles (US-based Startup)
+## Styles (US-based Startup)
 
 **Back-End Developer • Part-time • Remote**
 
@@ -108,248 +120,190 @@ Working as the primary Back-End Developer on a logistics SaaS platform used by t
 * Developing new backend features based on business and management requirements
 * Implementing backend modifications and business logic
 * Diagnosing and resolving bugs across existing backend services
-* Maintaining and optimizing backend services
-* Improving system stability, reliability, and performance
-* Supporting ongoing product development
-* Collaborating remotely with the team to deliver backend improvements
+* Maintaining and optimizing backend services for performance and availability
+* Improving system stability, reliability, and data throughput
+* Supporting ongoing product development and collaborating remotely with the team
 
 ---
 
-## 💻 Freelance Back-End Developer
+## Freelance Full-Stack Developer
 
-Developing backend systems for real-world project requirements using **Node.js, Express.js, and NestJS**.
+Developing end-to-end web and desktop systems for real-world project requirements using **React, Node.js, Express.js, and NestJS**.
 
 ### Responsibilities
 
-* Designing and developing RESTful APIs
-* Implementing authentication and authorization systems
-* Implementing Role-Based Access Control (RBAC)
+* Building responsive single-page applications with React, TypeScript, and clean state management
+* Designing and developing robust, documented RESTful APIs
+* Implementing authentication, authorization, and Role-Based Access Control (RBAC)
 * Designing and optimizing MongoDB, PostgreSQL, and MySQL databases
-* Structuring applications using clean architecture
-* Building modular backend services
-* Implementing validation and reliable API workflows
-* Debugging and optimizing backend services
-* Developing maintainable and scalable backend solutions
+* Structuring applications using clean architecture and modular design
+* Packaging web applications into standalone desktop clients using WebView2
+* Integrating third-party services, cloud media storage (Cloudinary), and real-time communication
 
 ---
 
-# 🏆 Featured Projects
+# 🚀 Featured Projects
 
-## 🔹 Eterna — Digital Wedding Invitation Platform
+## STRIDE — Gym & Sports Academy Desktop Management System
 
-### Node.js • MongoDB • React • Cloudinary
+### React • Node.js • Express.js • TypeScript • SQLite • Prisma • WebView2
 
-A full-stack digital wedding invitation platform with invitation lifecycle management, customer self-service, and admin approval workflows.
+An offline-first desktop management system designed for gyms and sports academies to manage their daily operations locally without relying on cloud infrastructure or constant internet connectivity.
 
 ### Highlights
 
-* Invitation lifecycle management
-* Customer self-service workflows
-* Admin approval workflows
-* RESTful API architecture
-* Invitation management
-* RSVP management
-* Guest messages
-* Gallery management
-* Authentication
-* Customer management
-* Reusable multi-template architecture
-* Dynamic themes
-* Content customization
-* Pricing and discount system
-* Cloudinary media storage and delivery
+* **Offline-First Database:** Local SQLite database with Prisma ORM optimized for low-spec branch PCs
+* **Interactive Frontend:** Component-driven UI built with React and TypeScript for seamless desktop workflows
+* **Member & Academy Management:** Member and guardian profiles, training schedules, coach payroll, and attendance tracking
+* **QR-Based Attendance:** Fast QR check-in for athletes and personnel
+* **Security & Access Control:** Role-based access control (RBAC) with granular branch-level permissions
+* **Safe Auto-Updater:** Dedicated updater with release verification and rollback mechanisms to update client installations safely without exposing source code
+* **Desktop Encapsulation:** Packaged as a performant desktop application via WebView2 and C# desktop shell
+* **[Live Preview](https://stride-gym.vercel.app/)**
 
 ---
 
-## 🔹 Defendants & Case Management System
+## Eterna — Digital Wedding Invitation Platform
 
-### NestJS • TypeScript • PostgreSQL
+### React • Node.js • Express.js • MongoDB • Cloudinary
 
-A secure case management platform developed for an Egyptian police department to manage defendants, legal cases, status tracking, and structured record retrieval.
+A full-stack digital wedding invitation SaaS platform with invitation lifecycle management, customer self-service, and admin approval workflows (currently live in beta with real users).
 
 ### Highlights
 
-* Secure backend architecture
+* **Full-Stack Architecture:** End-to-end architecture built with React, Node.js, Express.js, and MongoDB
+* **Self-Service Workflows:** Customer self-service invitation creation, customization, and live preview
+* **Administrative Operations:** Admin approval workflows, invitation lifecycle management, and user auditing
+* **RSVP & Guest Interaction:** Real-time RSVP management, attendee lists, and interactive guest messages
+* **Template Engine:** Multi-template architecture supporting reusable themes, typography, and responsive layouts
+* **Media & Cloud Delivery:** Optimized wedding gallery management powered by Cloudinary
+* **Monetization Engine:** Dynamic pricing tiers, promotional codes, and package management
+* **[Live Preview](https://eterna-invitations.vercel.app/)**
+
+---
+
+## Defendant Management System (DMS)
+
+### NestJS • Angular • TypeScript • PostgreSQL • WebView2
+
+A comprehensive, integrated desktop management system implemented and deployed for an Egyptian police department to manage defendant records, case status tracking, advanced search, and secure record retrieval *(specific department name and operational details withheld for confidentiality)*.
+
+### Highlights
+
+* **Complete Backend Architecture:** Engineered the entire backend business logic, REST APIs, and database schemas with NestJS and PostgreSQL
+* **Desktop Transformation:** Converted the platform from a web application into a secure standalone desktop application using WebView2
+* **Cross-Team Collaboration:** Built alongside a frontend colleague who developed the Angular user interface
+* **High-Security RBAC:** Granular role-based access control and strict permission barriers suited for police department operations
+* **Record Management:** Structured defendant record indexing, legal case tracking, and status progression
+* **Advanced Search & Retrieval:** Multi-parameter search queries, fast filtering, and report generation
+* **Data Integrity:** Strict input validation, relational foreign-key consistency, and comprehensive error handling
+
+---
+
+# 🧩 Full-Stack Capabilities
+
+## Modern Frontend Development
+
+Experienced in creating fast, intuitive, and accessible user interfaces:
+
+* Component-driven architectures using **React.js**
+* Clean state management and custom hooks
+* Type-safe interfaces with **TypeScript**
+* Responsive layouts with modern CSS, Tailwind, and Bootstrap
+* Fast client-side build tooling with **Vite**
+
+---
+
+## Authentication & Authorization
+
+Experienced in implementing secure authentication workflows:
+
+* JWT Authentication & Refresh Token Rotation
 * Role-Based Access Control (RBAC)
-* Legal case management
-* Defendant management
-* Status tracking
-* Structured record retrieval
-* Advanced filtering
-* Relational database design
-* RESTful APIs
-* Data validation
-* Modular service architecture
-* Maintainable backend operations
-
----
-
-## 🔹 Secure Access
-
-### NestJS • TypeScript • MongoDB
-
-A secure event access platform featuring authentication, two-factor authentication, role-based access control, and real-time QR-based gate validation.
-
-### Highlights
-
-* Authentication & Authorization
 * Two-Factor Authentication (2FA)
-* Role-Based Access Control
-* Event Management
-* Attendee Management
-* QR-Based Gate Validation
-* Real-Time Validation
-* Administrative Operations
-* Modular Backend Architecture
-* Secure Access Workflows
+* Password Hashing (bcrypt / Argon2)
+* Protected API Routes & Authorization Guards
 
 ---
 
-## 🔹 Events Ticketing Platform
+## Database Architecture
 
-### NestJS • TypeScript • PostgreSQL
+Experience working with both relational and document-based databases:
 
-A scalable event ticketing platform supporting event management, ticket tiers, booking workflows, attendee management, notifications, and organizer operations.
+### SQL (PostgreSQL, MySQL, SQLite)
 
-### Highlights
+* Relational Data Modeling & Normalization
+* Prisma ORM & Raw Query Optimization
+* Foreign-Key Constraints & Transactions
+* Indexing for High-Performance Queries
 
-* Event Management
-* Event Discovery
-* Ticket Tiers
-* Booking Workflows
-* QR-Based Ticket Generation
-* Attendee Check-In Validation
-* Automated Ticket Delivery
-* Organizer Management
-* Attendee Management
-* Notifications
-* Promo Codes
-* Waitlists
-* Real-Time Event Operations
-* Modular Backend Services
+### NoSQL (MongoDB)
+
+* Document-Based Data Modeling with Mongoose
+* Aggregation Pipelines
+* Schema Validation & Indexing
 
 ---
 
-# 🛠️ Backend Capabilities
+## API Design & Architecture
 
-## 🔐 Authentication & Authorization
+Experienced in designing and developing production APIs:
 
-Experienced in implementing secure authentication and authorization workflows including:
-
-* JWT Authentication
-* Role-Based Access Control
-* Two-Factor Authentication
-* User Authorization
-* Protected API Routes
-* Permission-Based Workflows
+* RESTful API Design & Best Practices
+* Express.js & NestJS Frameworks
+* Request Validation (DTOs, class-validator, Joi)
+* Global Exception Filters & Centralized Error Handling
+* Real-Time Bidirectional Events (Socket.io)
 
 ---
 
-## 🗄️ Database Architecture
+# 🎓 Education & Certifications
 
-Experience working with both relational and NoSQL databases.
-
-### SQL
-
-* PostgreSQL
-* MySQL
-* Relational Data Modeling
-* Database Schema Design
-* Query Optimization
-
-### NoSQL
-
-* MongoDB
-* Mongoose
-* Document-Based Data Modeling
-* Schema Design
-
----
-
-## 🌐 API Development
-
-Experienced in designing and developing backend APIs using:
-
-* RESTful API Architecture
-* Express.js
-* NestJS
-* Request Validation
-* Authentication Middleware
-* Authorization Middleware
-* Error Handling
-* API Testing
-* API Debugging
-
----
-
-## 🧩 Backend Architecture
-
-Focused on building maintainable backend applications using:
-
-* Clean Architecture
-* Modular Architecture
-* Separation of Concerns
-* Reusable Services
-* Structured Controllers
-* Service-Based Design
-* Maintainable Database Layers
-
----
-
-# 📚 Education & Certifications
-
-## 🎓 Back-end Development Diploma
+## Back-end Development Diploma (Node.js)
 
 **Route Training Center — 11/2025**
 
-Focused on server-side programming and backend development.
+Focused on server-side programming, scalable backend architecture, and REST API development.
 
 ### Covered
 
-* Node.js
-* Express.js
-* MongoDB
-* Mongoose
-* JWT Authentication
-* RESTful API Development
-* Server-Side Programming
+* Node.js, Express.js, MongoDB & Mongoose
+* JWT Authentication & Role-Based Access Control
+* RESTful API Development & Architecture
 
 ---
 
-## 🎓 Frontend Development Diploma
+## Frontend Development Diploma
 
 **Route Training Center — 03/2025**
 
+Focused on responsive, modern web interface development.
+
 ### Covered
 
-* HTML
-* CSS
-* JavaScript (ES6+)
-* Bootstrap
-* Tailwind CSS
-* MUI
-* React.js
+* HTML5, CSS3, JavaScript (ES6+)
+* Bootstrap, Tailwind CSS, Material UI (MUI)
+* React.js & Modern Frontend Architecture
 * Next.js Fundamentals
-* Responsive UI Development
 
 ---
 
-## 🎓 Programming Fundamentals Diploma
+## Programming Fundamentals Diploma
 
 **Route Training Center — 04/2024**
 
+Focused on computer science fundamentals and structured problem-solving.
+
 ### Covered
 
-* C++
-* Object-Oriented Programming
-* Data Structures
-* Algorithms
-* Design Patterns
-* Programming Fundamentals
+* C++ Programming
+* Object-Oriented Programming (OOP)
+* Data Structures & Algorithms
+* Software Design Patterns
 
 ---
 
-## 🎓 Diploma of Computer Science
+## Diploma of Computer Science
 
 **IDEAL Center for Computer & Advanced Technology — 05/2024**
 
@@ -357,55 +311,41 @@ Focused on server-side programming and backend development.
 
 ### Covered
 
-* Software Development
-* Databases
-* Algorithms
+* Software Engineering Fundamentals
+* Database Management Systems
+* Algorithmic Problem Solving
 * Computer Science Fundamentals
 
 ---
 
-# 📈 Current Focus
+# 🎯 Current Focus
 
-I'm continuously improving my backend engineering skills with a focus on:
+I'm continuously refining my full-stack engineering skills with a focus on:
 
-* Advanced NestJS
-* Scalable Backend Architecture
-* System Design
-* Distributed Systems
-* PostgreSQL Optimization
-* Database Architecture
-* Docker & Deployment
-* Automated Testing
-* Unit Testing
-* CI/CD
-* Backend Performance
-* Production-Ready Systems
+* Modern React & TypeScript state architectures
+* Advanced NestJS & Node.js backend systems
+* High-performance database indexing (PostgreSQL & MongoDB)
+* Offline-first desktop applications with WebView2
+* Scalable full-stack system design
+* Automated testing, CI/CD, and Docker deployments
 
 ---
 
 # 🔭 What I'm Working Toward
 
-My current goal is to deepen my expertise in backend engineering and system design while building reliable systems capable of handling real-world business requirements.
+My goal is to deliver impactful, production-ready full-stack applications that combine delightful, intuitive user interfaces with resilient, scalable backend infrastructures.
 
 I'm particularly interested in:
 
-* Designing scalable backend architectures
-* Building high-quality RESTful APIs
-* Improving database performance
-* Designing reliable distributed services
-* Writing maintainable and testable backend code
-* Building production-ready Node.js applications
+* End-to-end MERN & NestJS full-stack architectures
+* Designing high-throughput, clean RESTful APIs
+* Optimizing relational and document database performance
+* Building resilient offline-first and desktop web apps
+* Delivering high-quality, maintainable software for growing products
 
 ---
 
-# 🌍 Languages
-
-* 🇪🇬 **Arabic** — Native
-* 🇬🇧 **English** — Professional Working Proficiency
-
----
-
-# 🌍 Connect With Me
+# 🌐 Connect With Me
 
 <p align="center">
 
@@ -421,14 +361,8 @@ I'm particularly interested in:
 <img src="https://img.shields.io/badge/WhatsApp-Chat%20Now-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
 </a>
 
+<a href="https://dev-mahmoud-portfolio.web.app/">
+<img src="https://img.shields.io/badge/Portfolio-Visit%20Website-00C7B7?style=for-the-badge&logo=firebase&logoColor=white"/>
+</a>
+
 </p>
-
----
-
-<div align="center">
-
-### ⭐ Thanks for visiting my GitHub profile ⭐
-
-Building secure, scalable, and maintainable backend systems with Node.js, NestJS, and modern backend technologies.
-
-</div>
